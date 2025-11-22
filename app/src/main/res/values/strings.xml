@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">AI Nutrition Scanner</string>
+    <string name="default_web_client_id" translatable="false">YOUR_GOOGLE_WEB_CLIENT_ID.apps.googleusercontent.com</string>
+</resources>
